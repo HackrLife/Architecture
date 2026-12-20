@@ -51,3 +51,9 @@ Follow: https://x.com/HackrLife
 ## A note on examples
 
 Sample data is labelled as illustrative. Companies, tools and numbers are named only where they are real and sourced.
+
+---
+
+## About this work
+
+Built by Dev Das as a personal project, on my own time and equipment. It is not connected to or endorsed by any employer. Demos run on synthetic or sample data. No real customer or company data is used.
